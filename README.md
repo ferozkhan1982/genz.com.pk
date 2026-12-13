@@ -14,7 +14,7 @@
   <meta property="og:title" content="GEN Z – Cricket, Sports & Protection Netting">
   <meta property="og:description" content="Indoor cricket netting, anti-bird protection, sports safety nets and fishing cast nets in Pakistan.">
   <meta property="og:url" content="https://genz.com.pk/">
-  <meta property="og:image" content="https://genz.com.pk/images/indoor-cricket-net-installation.jpg">
+  <meta property="og:image" content="https://genz.com.pk/images/genz.com.pkimagesindoor-cricket-net-installation.jpg">
 
   <style>
     :root {
