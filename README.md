@@ -15,7 +15,7 @@
   <meta property="og:title" content="GEN Z – Feroz Fisherman | Cricket & Bird Protection Netting">
   <meta property="og:description" content="Indoor cricket netting, practice nets and anti-bird protection netting in Karachi, Pakistan.">
   <meta property="og:url" content="https://genz.com.pk/">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1200&q=85">
+  <meta property="og:image" content="https://raw.githubusercontent.com/ferozkhan1982/genz.com.pk/refs/heads/main/RR%206-BHK%2C%20Lonavala__Beautiful%20Lonavala%20Villa%20Getaway%20%E2%80%93%20Book%20Now%20with%20My%20Villa%20Stay!__6-BHK_Upto%2012%20Guests_7-Bathrooms_Pets%20are%20welcome__%23MyVillaStay%20%23LuxuryStay%20%23LonavalaVilla%20%23LonavalaGetaway%20%23VillaInLonavala%20%23Week.jpg">
 
   <style>
     :root {
