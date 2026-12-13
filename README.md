@@ -1,320 +1,392 @@
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10251d">
 
-  <title>GEN Z | Feroz Fisherman Netting Sale & Services Pakistan</title>
-  <meta name="description" content="GEN Z provides indoor cricket netting, anti-bird protection netting, safety netting and fishing cast nets in Pakistan. Contact us for enquiries.">
-  <meta name="robots" content="index, follow">
+  <title>GEN Z – Indoor Cricket Netting, Anti-Bird & Safety Netting Pakistan</title>
+  <meta name="description" content="GEN Z – Feroz Fisherman provides indoor cricket practice nets, anti-bird and pigeon protection netting, sports safety netting and fishing cast nets in Karachi, Pakistan. Contact us for a quotation.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://genz.com.pk/">
 
-  <meta property="og:title" content="GEN Z Netting Sale & Services">
-  <meta property="og:description" content="Cricket nets, anti-bird nets, safety nets and fishing cast nets in Pakistan.">
-  <meta property="og:url" content="https://genz.com.pk/">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GEN Z – Feroz Fisherman">
+  <meta property="og:title" content="GEN Z – Cricket, Sports & Protection Netting">
+  <meta property="og:description" content="Indoor cricket netting, anti-bird protection, sports safety nets and fishing cast nets in Pakistan.">
+  <meta property="og:url" content="https://genz.com.pk/">
+  <meta property="og:image" content="https://genz.com.pk/images/indoor-cricket-net-installation.jpg">
 
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
+    :root {
+      --ink:#14231d;
+      --green:#123b2b;
+      --dark:#0b1d15;
+      --lime:#c9ef72;
+      --cream:#f5f4ed;
+      --muted:#64736b;
+      --line:#dfe5dc;
+      --white:#fff;
+      --shadow:0 18px 55px rgba(13,39,27,.12);
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
-
+    * {box-sizing:border-box}
+    html {scroll-behavior:smooth;scroll-padding-top:90px}
     body {
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.6;
-      color: #24352d;
-      background: #f7f9f6;
+      margin:0;
+      background:var(--cream);
+      color:var(--ink);
+      font-family:Arial,sans-serif;
+      line-height:1.65;
+    }
+
+    img {max-width:100%;display:block}
+    a {color:inherit}
+    .wrap {width:min(1160px,92%);margin:auto}
+
+    .top {
+      background:var(--dark);
+      color:#eaf2e9;
+      font-size:.88rem;
+    }
+
+    .top .wrap {
+      display:flex;
+      justify-content:space-between;
+      gap:12px;
+      padding:9px 0;
+      flex-wrap:wrap;
     }
 
     header {
-      background: #123b2b;
-      color: white;
-      padding: 16px 5%;
+      background:rgba(245,244,237,.97);
+      position:sticky;
+      top:0;
+      z-index:20;
+      border-bottom:1px solid var(--line);
+      backdrop-filter:blur(10px);
     }
 
     .nav {
-      max-width: 1200px;
-      margin: auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 18px;
-      flex-wrap: wrap;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:18px;
+      padding:14px 0;
     }
 
-    .logo {
-      font-size: 27px;
-      font-weight: 800;
-      color: #f2c66d;
-      text-decoration: none;
+    .brand {
+      font-weight:900;
+      font-size:1.4rem;
+      text-decoration:none;
+      line-height:1.2;
     }
 
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      flex-wrap: wrap;
+    .brand span {
+      display:block;
+      color:var(--muted);
+      font-size:.65rem;
+      letter-spacing:.1em;
+      text-transform:uppercase;
     }
 
-    .nav-links a {
-      color: white;
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 600;
+    nav {
+      display:flex;
+      align-items:center;
+      gap:17px;
+      flex-wrap:wrap;
     }
 
-    .nav-links a:hover {
-      color: #f2c66d;
+    nav a {
+      text-decoration:none;
+      font-size:.88rem;
+      font-weight:700;
+    }
+
+    nav a:hover {color:#477c4f}
+
+    .btn {
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      padding:12px 19px;
+      border-radius:999px;
+      background:var(--lime);
+      color:var(--ink);
+      text-decoration:none;
+      font-weight:850;
+      border:0;
+    }
+
+    .btn.dark {background:var(--green);color:white}
+    .btn.outline {
+      background:transparent;
+      border:1px solid rgba(255,255,255,.65);
+      color:white;
     }
 
     .hero {
-      background: linear-gradient(135deg, #123b2b, #236044);
-      color: white;
-      padding: 90px 5%;
-      text-align: center;
+      background:
+        linear-gradient(90deg,rgba(8,28,19,.94),rgba(8,28,19,.58)),
+        url('images/indoor-cricket-net-installation.jpg') center/cover;
+      color:white;
+      padding:100px 0 90px;
     }
 
-    .hero-content {
-      max-width: 850px;
-      margin: auto;
+    .eyebrow {
+      color:#8bbd53;
+      font-weight:850;
+      text-transform:uppercase;
+      letter-spacing:.15em;
+      font-size:.78rem;
     }
+
+    .hero .eyebrow {color:var(--lime)}
 
     .hero h1 {
-      font-size: clamp(32px, 5vw, 54px);
-      line-height: 1.15;
-      margin-bottom: 20px;
+      font-size:clamp(2.5rem,6vw,5rem);
+      line-height:1.04;
+      max-width:850px;
+      margin:17px 0;
     }
 
     .hero p {
-      font-size: 18px;
-      margin-bottom: 28px;
-      color: #e5eee8;
+      max-width:690px;
+      color:#e2e9e2;
+      font-size:1.12rem;
     }
 
-    .btn {
-      display: inline-block;
-      padding: 13px 23px;
-      margin: 6px;
-      border-radius: 7px;
-      background: #f2c66d;
-      color: #173b2b;
-      text-decoration: none;
-      font-weight: 700;
+    .actions {
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+      margin-top:27px;
     }
 
-    .btn-outline {
-      background: transparent;
-      color: white;
-      border: 2px solid white;
+    .hero-note {
+      font-size:.84rem;
+      color:#d0dbd2;
+      margin-top:22px;
     }
 
-    section {
-      padding: 65px 5%;
+    section {padding:76px 0}
+    .band {background:#e7eddf}
+
+    .section-head {
+      max-width:760px;
+      margin-bottom:32px;
     }
 
-    .container {
-      max-width: 1200px;
-      margin: auto;
+    .section-head h2 {
+      font-size:clamp(2rem,4vw,3.2rem);
+      line-height:1.1;
+      margin:10px 0;
     }
 
-    .section-title {
-      text-align: center;
-      margin-bottom: 35px;
+    .section-head p {color:var(--muted);margin:0}
+
+    .grid {
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:23px;
     }
 
-    .section-title h2 {
-      color: #123b2b;
-      font-size: clamp(26px, 4vw, 36px);
-      margin-bottom: 8px;
+    .service {
+      background:white;
+      border:1px solid var(--line);
+      border-radius:22px;
+      overflow:hidden;
+      box-shadow:var(--shadow);
     }
 
-    .section-title p {
-      color: #66736b;
+    .service img {
+      width:100%;
+      height:270px;
+      object-fit:cover;
     }
 
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 22px;
-    }
+    .service .body {padding:25px}
+    .service h3 {font-size:1.4rem;margin:0 0 8px}
+    .service p {color:var(--muted)}
+    .service ul {padding-left:20px;color:#35483d}
 
-    .service-card {
-      background: white;
-      padding: 28px;
-      border-radius: 12px;
-      border: 1px solid #e2e9e3;
-      box-shadow: 0 5px 18px rgba(0,0,0,0.05);
-    }
-
-    .service-card .symbol {
-      font-size: 35px;
-      margin-bottom: 12px;
-    }
-
-    .service-card h3 {
-      color: #123b2b;
-      margin-bottom: 10px;
-    }
-
-    .service-card p {
-      color: #657168;
-      margin-bottom: 15px;
-    }
-
-    .service-card a {
-      color: #167447;
-      font-weight: 700;
-      text-decoration: none;
-    }
-
-    .gallery-section {
-      background: #edf3ee;
-      text-align: center;
-    }
-
-    .gallery-preview {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 15px;
-      margin: 28px 0;
-    }
-
-    .gallery-placeholder {
-      min-height: 155px;
-      border-radius: 10px;
-      background: linear-gradient(140deg, #174b35, #8aab91);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: white;
-      font-size: 17px;
-      font-weight: bold;
-      padding: 15px;
+    .service-link {
+      display:inline-block;
+      margin-top:8px;
+      color:#245d37;
+      font-weight:850;
+      text-decoration:none;
     }
 
     .about {
-      text-align: center;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:42px;
+      align-items:center;
     }
 
-    .about p {
-      max-width: 800px;
-      margin: 12px auto;
-      color: #5d6b62;
+    .about img {
+      width:100%;
+      height:420px;
+      object-fit:cover;
+      border-radius:24px;
     }
 
-    .contact {
-      background: #123b2b;
-      color: white;
-      text-align: center;
+    .about p {color:var(--muted)}
+
+    .steps {
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:18px;
     }
 
-    .contact h2 {
-      font-size: 32px;
-      margin-bottom: 12px;
+    .step {
+      background:white;
+      border:1px solid var(--line);
+      border-radius:18px;
+      padding:22px;
     }
 
-    .contact p {
-      margin-bottom: 18px;
-      color: #e2eee6;
+    .step b {font-size:1.08rem}
+    .step p {color:var(--muted)}
+
+    .gallery-grid {
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:16px;
     }
+
+    .gallery-grid figure {
+      margin:0;
+      background:white;
+      border-radius:16px;
+      overflow:hidden;
+      box-shadow:var(--shadow);
+    }
+
+    .gallery-grid img {
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .gallery-grid figcaption {
+      padding:12px 15px;
+      font-weight:750;
+    }
+
+    .faq {max-width:850px}
+    .faq details {
+      background:white;
+      border:1px solid var(--line);
+      border-radius:14px;
+      padding:17px 20px;
+      margin:10px 0;
+    }
+
+    .faq summary {font-weight:800;cursor:pointer}
+    .faq p {color:var(--muted)}
+
+    .contact {background:var(--green);color:white}
+    .contact .section-head p {color:#d2dfd4}
+
+    .contact-grid {
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:25px;
+    }
+
+    .contact-card {
+      background:rgba(255,255,255,.08);
+      border:1px solid rgba(255,255,255,.18);
+      border-radius:20px;
+      padding:25px;
+    }
+
+    .contact-card p {color:#d2dfd4}
+    .contact-card a:not(.btn) {color:var(--lime);font-weight:800}
 
     footer {
-      background: #0b291d;
-      color: #dce8df;
-      padding: 25px 5%;
-      text-align: center;
-      font-size: 14px;
+      background:var(--dark);
+      color:#d6e0d7;
+      padding:30px 0;
+      font-size:.9rem;
     }
 
-    footer a {
-      color: #f2c66d;
-      text-decoration: none;
+    .foot {
+      display:flex;
+      justify-content:space-between;
+      gap:20px;
+      flex-wrap:wrap;
     }
 
-    .whatsapp-float {
-      position: fixed;
-      right: 20px;
-      bottom: 20px;
-      z-index: 999;
-      background: #25D366;
-      color: white;
-      text-decoration: none;
-      border-radius: 50px;
-      padding: 13px 18px;
-      font-weight: bold;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+    .fine {font-size:.8rem;color:#aebdb1}
+
+    .wa {
+      position:fixed;
+      right:19px;
+      bottom:19px;
+      z-index:30;
+      background:#20b85a;
+      color:white;
+      border-radius:999px;
+      padding:14px 19px;
+      text-decoration:none;
+      font-weight:900;
+      box-shadow:0 5px 20px rgba(0,0,0,.2);
     }
 
-    @media (max-width: 700px) {
-      header {
-        padding: 14px 5%;
-      }
+    @media(max-width:900px) {
+      .nav {flex-wrap:wrap}
+      nav {order:3;width:100%;justify-content:center}
+    }
 
-      .nav {
-        justify-content: center;
-        text-align: center;
-      }
+    @media(max-width:650px) {
+      .top .wrap {justify-content:center;text-align:center}
+      .nav {justify-content:center}
+      nav {gap:12px}
+      nav a {font-size:.78rem}
+      .nav > .btn {display:none}
+      .hero {padding:68px 0}
+      .grid,.about,.contact-grid {grid-template-columns:1fr}
+      .steps {grid-template-columns:1fr}
+      .gallery-grid {grid-template-columns:1fr 1fr}
+      .about img {height:290px}
+      section {padding:58px 0}
+      .service img {height:220px}
+    }
 
-      .nav-links {
-        justify-content: center;
-        gap: 12px 16px;
-      }
-
-      .nav-links a {
-        font-size: 13px;
-      }
-
-      .hero {
-        padding: 65px 6%;
-      }
-
-      .hero p {
-        font-size: 16px;
-      }
-
-      section {
-        padding: 48px 5%;
-      }
-
-      .services-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .gallery-preview {
-        grid-template-columns: 1fr;
-      }
-
-      .gallery-placeholder {
-        min-height: 130px;
-      }
-
-      .whatsapp-float {
-        right: 14px;
-        bottom: 14px;
-        padding: 12px 15px;
-      }
+    @media(max-width:420px) {
+      .gallery-grid {grid-template-columns:1fr}
     }
   </style>
 
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "GEN Z - Feroz Fisherman Netting Sale & Services",
-    "url": "https://genz.com.pk/",
-    "telephone": "+923452355608",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Khadda Market, Yaqoob Shera Road, Lyari",
-      "addressLocality": "Karachi",
-      "addressRegion": "Sindh",
-      "postalCode": "75660",
-      "addressCountry": "PK"
+    "@context":"https://schema.org",
+    "@type":"LocalBusiness",
+    "@id":"https://genz.com.pk/#business",
+    "name":"GEN Z – Feroz Fisherman Netting Sale & Services",
+    "alternateName":["Feroz Fisherman","GEN Z"],
+    "url":"https://genz.com.pk/",
+    "telephone":"+923452355608",
+    "description":"Indoor cricket netting, anti-bird protection netting, sports safety netting and fishing cast nets in Karachi, Pakistan.",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"Khadda Market, Lyari",
+      "addressLocality":"Karachi",
+      "addressRegion":"Sindh",
+      "addressCountry":"PK"
+    },
+    "areaServed":[
+      {"@type":"City","name":"Karachi"},
+      {"@type":"AdministrativeArea","name":"Sindh"},
+      {"@type":"Country","name":"Pakistan"}
+    ],
+    "contactPoint":{
+      "@type":"ContactPoint",
+      "telephone":"+923452355608",
+      "contactType":"customer service",
+      "availableLanguage":["English","Urdu"]
     }
   }
   </script>
@@ -322,154 +394,556 @@
 
 <body>
 
-<header>
-  <nav class="nav">
-    <a class="logo" href="index.html">GEN Z</a>
-
-    <div class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="indoor-cricket-netting.html">Cricket Nets</a>
-      <a href="anti-bird-protection-netting.html">Anti-Bird Nets</a>
-      <a href="safety-netting.html">Safety Nets</a>
-      <a href="fishing-cast-net.html">Fishing Nets</a>
-      <a href="gallery.html">Project Gallery</a>
+  <div class="top">
+    <div class="wrap">
+      <span>Karachi, Sindh, Pakistan</span>
+      <span>Call / WhatsApp: +92 345 2355608</span>
     </div>
-  </nav>
-</header>
+  </div>
 
-<main>
-
-  <section class="hero">
-    <div class="hero-content">
-      <h1>Professional Netting Sale & Services in Pakistan</h1>
-
-      <p>
-        Indoor Cricket Netting, Anti-Bird Protection Netting,
-        Safety Netting and Fishing Cast Nets.
-      </p>
-
-      <a class="btn" href="gallery.html">View Project Gallery</a>
-
-      <a class="btn btn-outline"
-         href="https://wa.me/923452355608"
-         target="_blank" rel="noopener">
-        Contact on WhatsApp
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home">
+        GEN Z
+        <span>Feroz Fisherman · Netting Solutions</span>
       </a>
+
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#cricket">Cricket Nets</a>
+        <a href="#bird">Anti-Bird Nets</a>
+        <a href="#safety">Safety Nets</a>
+        <a href="#fishing">Fishing Nets</a>
+        <a href="#gallery">Project Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="btn dark" href="https://wa.me/923452355608">Get a Quote</a>
     </div>
-  </section>
+  </header>
 
-  <section>
-    <div class="container">
-      <div class="section-title">
-        <h2>Our Netting Services</h2>
-        <p>Explore our main products and services.</p>
+  <main id="home">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow">Feroz Fisherman · Karachi, Pakistan</div>
+
+        <h1>Cricket Netting, Sports Nets & Bird Protection Solutions</h1>
+
+        <p>
+          Practical netting solutions for indoor cricket practice,
+          sports grounds, balconies, rooftops, bird protection
+          and fishing requirements. Contact GEN Z for project details
+          and a quotation.
+        </p>
+
+        <div class="actions">
+          <a class="btn" href="#contact">Request a Quotation</a>
+          <a class="btn outline" href="https://wa.me/923452355608">WhatsApp Us</a>
+        </div>
+
+        <div class="hero-note">
+          GEN Z – Feroz Fisherman Netting Sale & Services
+        </div>
       </div>
+    </section>
 
-      <div class="services-grid">
-
-        <article class="service-card">
-          <div class="symbol">🏏</div>
-          <h3>Indoor Cricket Netting</h3>
+    <!-- INDOOR CRICKET -->
+    <section id="cricket">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Sports netting</div>
+          <h2>Indoor Cricket Netting & Practice Nets</h2>
           <p>
-            Netting solutions for cricket practice areas,
-            indoor facilities and training spaces.
+            Netting solutions for cricket academies, indoor facilities,
+            schools, clubs and private training spaces.
           </p>
-          <a href="indoor-cricket-netting.html">Explore Service →</a>
-        </article>
+        </div>
 
-        <article class="service-card">
-          <div class="symbol">🕊️</div>
-          <h3>Anti-Bird Protection Netting</h3>
+        <div class="grid">
+
+          <article class="service">
+            <img
+              src="images/indoor-cricket-practice-nets.jpg"
+              alt="Indoor cricket practice nets installation"
+              loading="lazy"
+            >
+            <div class="body">
+              <h3>🏏 Indoor Cricket Practice Nets</h3>
+              <p>
+                Netting solutions for cricket practice areas,
+                indoor facilities and training spaces.
+              </p>
+              <ul>
+                <li>Indoor cricket practice enclosures</li>
+                <li>Cricket academy and school nets</li>
+                <li>Custom dimensions after measurement</li>
+                <li>Repair and replacement enquiries</li>
+              </ul>
+              <a class="service-link" href="https://wa.me/923452355608">
+                Explore Service / Ask for Quote →
+              </a>
+            </div>
+          </article>
+
+          <article class="service">
+            <img
+              src="images/sports-ball-stop-netting.jpg"
+              alt="Sports ground ball stop protective netting"
+              loading="lazy"
+            >
+            <div class="body">
+              <h3>Sports & Ball-Stop Netting</h3>
+              <p>
+                Protective netting for sports grounds and practice areas
+                to help contain balls within designated spaces.
+              </p>
+              <ul>
+                <li>Sports ground perimeter nets</li>
+                <li>Backstop and ball-stop netting</li>
+                <li>Practice-area protection</li>
+                <li>Net options according to project needs</li>
+              </ul>
+              <a class="service-link" href="https://wa.me/923452355608">
+                Ask for Sports Netting Quote →
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ANTI BIRD -->
+    <section class="band" id="bird">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Bird protection netting</div>
+          <h2>Anti-Bird & Pigeon Protection Netting</h2>
           <p>
-            Netting options for balconies, buildings,
-            windows and other suitable spaces.
+            Bird protection netting enquiries for residential and
+            commercial buildings, balconies, windows and rooftops.
           </p>
-          <a href="anti-bird-protection-netting.html">Explore Service →</a>
-        </article>
+        </div>
 
-        <article class="service-card">
-          <div class="symbol">🛡️</div>
-          <h3>Safety Netting</h3>
+        <div class="grid">
+
+          <article class="service">
+            <img
+              src="images/pigeon-balcony-protection-net.jpg"
+              alt="Pigeon anti-bird protection netting on a balcony"
+              loading="lazy"
+            >
+            <div class="body">
+              <h3>Pigeon Balcony Protection Nets</h3>
+              <p>
+                Discuss suitable pigeon and bird protection netting
+                for balconies, windows, ducts and open spaces.
+              </p>
+              <ul>
+                <li>Balcony bird protection nets</li>
+                <li>Pigeon exclusion netting</li>
+                <li>Window and duct protection</li>
+                <li>Site-specific measurements</li>
+              </ul>
+              <a class="service-link" href="https://wa.me/923452355608">
+                Ask for Anti-Bird Netting Quote →
+              </a>
+            </div>
+          </article>
+
+          <article class="service">
+            <img
+              src="images/commercial-anti-bird-netting.jpg"
+              alt="Commercial rooftop anti-bird protection netting"
+              loading="lazy"
+            >
+            <div class="body">
+              <h3>Commercial Anti-Bird Netting</h3>
+              <p>
+                Bird protection netting enquiries for suitable
+                commercial rooftops, warehouses and buildings.
+              </p>
+              <ul>
+                <li>Rooftop and terrace netting</li>
+                <li>Commercial building protection</li>
+                <li>Custom net dimensions</li>
+                <li>Installation enquiries</li>
+              </ul>
+              <a class="service-link" href="https://wa.me/923452355608">
+                Contact Us for Commercial Nets →
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SAFETY NETTING -->
+    <section id="safety">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Protective netting</div>
+          <h2>Safety Netting Solutions</h2>
           <p>
-            Netting solutions for selected residential,
-            commercial and sports applications.
+            Netting enquiries for suitable buildings, sports areas,
+            balconies and other spaces where protective netting is required.
           </p>
-          <a href="safety-netting.html">Explore Service →</a>
-        </article>
+        </div>
 
-        <article class="service-card">
-          <div class="symbol">🎣</div>
-          <h3>Fishing Cast Net</h3>
+        <div class="grid">
+          <article class="service">
+            <img
+              src="images/safety-netting.jpg"
+              alt="Safety netting installation for a building or protective area"
+              loading="lazy"
+            >
+            <div class="body">
+              <h3>Building & Area Safety Nets</h3>
+              <p>
+                Discuss suitable safety netting options according
+                to the location, intended use and site conditions.
+              </p>
+              <ul>
+                <li>Protective netting enquiries</li>
+                <li>Building and open-area netting</li>
+                <li>Custom measurements</li>
+                <li>Material and fixing assessment</li>
+              </ul>
+              <a class="service-link" href="https://wa.me/923452355608">
+                Enquire About Safety Netting →
+              </a>
+            </div>
+          </article>
+
+          <article class="service">
+            <img
+              src="images/net-installation-team.jpg"
+              alt="Netting installation work by a netting team"
+              loading="lazy"
+            >
+            <div class="body">
+              <h3>Net Installation & Project Work</h3>
+              <p>
+                Share project photos and dimensions to discuss
+                installation requirements and quotation details.
+              </p>
+              <ul>
+                <li>Project-specific net selection</li>
+                <li>Site measurements</li>
+                <li>Installation scope discussion</li>
+                <li>Maintenance enquiries</li>
+              </ul>
+              <a class="service-link" href="https://wa.me/923452355608">
+                Discuss Your Project →
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FISHING CAST NET -->
+    <section class="band" id="fishing">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Fishing net products</div>
+          <h2>Fishing Cast Nets</h2>
           <p>
-            Fishing cast net options for fishing-related
-            requirements. Contact us for details.
+            Fishing cast net enquiries for customers looking for
+            fishing net products and related netting requirements.
           </p>
-          <a href="fishing-cast-net.html">Explore Service →</a>
-        </article>
+        </div>
 
+        <div class="grid">
+          <article class="service">
+            <img
+              src="images/fishing-cast-net.jpg"
+              alt="Fishing cast net product"
+              loading="lazy"
+            >
+            <div class="body">
+              <h3>Fishing Cast Net</h3>
+              <p>
+                Contact GEN Z – Feroz Fisherman to discuss cast net
+                availability, sizes, material and product details.
+              </p>
+              <ul>
+                <li>Fishing cast net enquiries</li>
+                <li>Size and mesh discussions</li>
+                <li>Product details on request</li>
+                <li>Contact for current availability</li>
+              </ul>
+              <a class="service-link" href="https://wa.me/923452355608">
+                Ask About Fishing Cast Nets →
+              </a>
+            </div>
+          </article>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="gallery-section">
-    <div class="container">
-      <div class="section-title">
-        <h2>Our Project Gallery</h2>
-        <p>See our work and project photographs.</p>
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="wrap about">
+        <img
+          src="images/net-installation-team.jpg"
+          alt="GEN Z netting installation project"
+          loading="lazy"
+        >
+
+        <div>
+          <div class="eyebrow">One business · Two names</div>
+          <h2>Meet GEN Z – Feroz Fisherman</h2>
+          <p>
+            GEN Z and Feroz Fisherman Netting Sale & Services
+            represent the same business identity. We provide
+            netting-related products and project enquiries in Karachi.
+          </p>
+          <p>
+            Share your location, approximate measurements and
+            project photos so the required netting and installation
+            details can be discussed.
+          </p>
+          <a class="btn dark" href="https://wa.me/923452355608">
+            Discuss Your Project
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="band">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Our process</div>
+          <h2>From Enquiry to Project Planning</h2>
+          <p>Share clear project information to help us understand your requirements.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <b>01. Share Your Requirement</b>
+            <p>
+              Send your location, photos and approximate length,
+              width and height.
+            </p>
+          </div>
+
+          <div class="step">
+            <b>02. Discuss the Solution</b>
+            <p>
+              Discuss net type, mesh, material, fixing points
+              and site conditions.
+            </p>
+          </div>
+
+          <div class="step">
+            <b>03. Request a Quotation</b>
+            <p>
+              Confirm material details, project scope,
+              installation cost and timeline.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT GALLERY -->
+    <section id="gallery">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Our work</div>
+          <h2>Project Gallery</h2>
+          <p>
+            View netting project images. Replace these sample image
+            paths with photographs of your own completed work.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+
+          <figure>
+            <img src="images/indoor-cricket-net-installation.jpg"
+                 alt="Indoor cricket net installation project"
+                 loading="lazy">
+            <figcaption>Indoor Cricket Net Installation</figcaption>
+          </figure>
+
+          <figure>
+            <img src="images/indoor-cricket-practice-nets.jpg"
+                 alt="Indoor cricket practice net project"
+                 loading="lazy">
+            <figcaption>Cricket Practice Nets</figcaption>
+          </figure>
+
+          <figure>
+            <img src="images/sports-ball-stop-netting.jpg"
+                 alt="Sports ground ball stop netting project"
+                 loading="lazy">
+            <figcaption>Sports Ball-Stop Netting</figcaption>
+          </figure>
+
+          <figure>
+            <img src="images/pigeon-balcony-protection-net.jpg"
+                 alt="Pigeon balcony protection net project"
+                 loading="lazy">
+            <figcaption>Pigeon Protection Netting</figcaption>
+          </figure>
+
+          <figure>
+            <img src="images/commercial-anti-bird-netting.jpg"
+                 alt="Commercial anti-bird netting project"
+                 loading="lazy">
+            <figcaption>Commercial Bird Protection</figcaption>
+          </figure>
+
+          <figure>
+            <img src="images/net-installation-team.jpg"
+                 alt="Net installation team project"
+                 loading="lazy">
+            <figcaption>Net Installation Work</figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section>
+      <div class="wrap faq">
+        <div class="section-head">
+          <div class="eyebrow">FAQs</div>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <details>
+          <summary>Do you provide indoor cricket netting in Karachi?</summary>
+          <p>
+            Contact GEN Z – Feroz Fisherman with your project location
+            and dimensions to discuss indoor cricket netting requirements.
+          </p>
+        </details>
+
+        <details>
+          <summary>Can I request pigeon and anti-bird protection nets?</summary>
+          <p>
+            You can enquire about bird protection netting for balconies,
+            windows, ducts and suitable commercial spaces.
+          </p>
+        </details>
+
+        <details>
+          <summary>Do you provide sports safety netting?</summary>
+          <p>
+            Contact us with your intended use, site photos and
+            measurements to discuss suitable sports and protective netting.
+          </p>
+        </details>
+
+        <details>
+          <summary>Can I enquire about fishing cast nets?</summary>
+          <p>
+            Yes. Contact us to discuss cast net sizes, material
+            and current product availability.
+          </p>
+        </details>
+
+        <details>
+          <summary>Do you serve areas outside Karachi?</summary>
+          <p>
+            Contact the team to confirm current service coverage
+            and travel or delivery arrangements for your location.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Contact GEN Z</div>
+          <h2>Tell Us About Your Netting Project</h2>
+          <p>
+            Call or WhatsApp to discuss cricket netting, bird protection,
+            safety netting or fishing cast nets.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>GEN Z – Feroz Fisherman</h3>
+            <p>Khadda Market, Lyari, Karachi, Sindh, Pakistan</p>
+
+            <p>
+              Phone / WhatsApp:
+              <a href="tel:+923452355608">+92 345 2355608</a>
+            </p>
+
+            <a class="btn" href="https://wa.me/923452355608">
+              Chat on WhatsApp
+            </a>
+          </div>
+
+          <div class="contact-card">
+            <h3>Request a Quotation</h3>
+            <p>For a faster response, include:</p>
+            <ul>
+              <li>Your area / project location</li>
+              <li>Type of netting required</li>
+              <li>Approximate dimensions</li>
+              <li>Photos or a short video of the site</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="wrap foot">
+      <div>
+        <strong>GEN Z – Feroz Fisherman</strong><br>
+        Cricket, Sports & Protective Netting Solutions
       </div>
 
-      <div class="gallery-preview">
-        <div class="gallery-placeholder">Cricket Net Projects</div>
-        <div class="gallery-placeholder">Anti-Bird Net Projects</div>
-        <div class="gallery-placeholder">Safety Net Projects</div>
+      <div>
+        <a href="#home">Home</a> |
+        <a href="#cricket">Cricket Nets</a> |
+        <a href="#bird">Bird Protection</a> |
+        <a href="#gallery">Gallery</a> |
+        <a href="#contact">Contact</a>
       </div>
 
-      <a class="btn" href="gallery.html">Open Full Project Gallery</a>
-    </div>
-  </section>
+      <div>© <span id="year"></span> GEN Z. All rights reserved.</div>
 
-  <section class="about">
-    <div class="container">
-      <div class="section-title">
-        <h2>About GEN Z</h2>
-      </div>
-
-      <p>
-        GEN Z - Feroz Fisherman Netting Sale & Services
-        offers netting products and service enquiries in Pakistan.
-        Contact us to discuss your project requirements,
-        product options and service availability.
+      <p class="fine">
+        Service availability, materials, installation scope,
+        warranty and coverage are confirmed individually for each project.
       </p>
     </div>
-  </section>
+  </footer>
 
-  <section class="contact">
-    <div class="container">
-      <h2>Need Netting for Your Project?</h2>
-      <p>Contact GEN Z for product information and enquiries.</p>
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a
+    class="wa"
+    href="https://wa.me/923452355608"
+    target="_blank"
+    rel="noopener"
+    aria-label="Chat with GEN Z on WhatsApp"
+  >
+    WhatsApp
+  </a>
 
-      <a class="btn"
-         href="https://wa.me/923452355608"
-         target="_blank" rel="noopener">
-        Chat with Us on WhatsApp
-      </a>
-    </div>
-  </section>
-
-</main>
-
-<footer>
-  <p>© 2026 GEN Z - Feroz Fisherman Netting Sale & Services.</p>
-  <p>Khadda Market, Yaqoob Shera Road, Lyari, Karachi, Pakistan.</p>
-  <p><a href="gallery.html">Project Gallery</a></p>
-</footer>
-
-<a class="whatsapp-float"
-   href="https://wa.me/923452355608"
-   target="_blank" rel="noopener"
-   aria-label="Chat with GEN Z on WhatsApp">
-  ☎ WhatsApp
-</a>
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
 
 </body>
 </html>
