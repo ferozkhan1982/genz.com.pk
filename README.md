@@ -465,7 +465,7 @@
 
           <article class="service">
             <img
-              src="images/indoor-cricket-practice-nets.jpg"
+              src="https://github.com/ferozkhan1982/genz.com.pk/blob/main/Indoor%20Cricket%20Nets%20Installation%20crew.png?raw=true"
               alt="Indoor cricket practice nets installation"
               loading="lazy"
             >
