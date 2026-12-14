@@ -489,7 +489,200 @@
 
           <article class="service">
             <img
-              src="images/sports-ball-stop-netting.jpg"
+              src="ferozkhan1982
+genz.com.pk
+Repository navigation
+Code
+Issues
+Pull requests
+Actions
+Projects
+Wiki
+Security and quality
+Insights
+Settings
+Files
+Go to file
+t
+T
+CNAME
+README.md
+genz.com.pk
+/
+README.md
+in
+main
+
+Edit
+
+Preview
+Indent mode
+
+Spaces
+Indent size
+
+2
+Line wrap mode
+
+Soft wrap
+Editing README.md file contents
+382
+383
+384
+385
+386
+387
+388
+389
+390
+391
+392
+393
+394
+395
+396
+397
+398
+399
+400
+401
+402
+403
+404
+405
+406
+407
+408
+409
+410
+411
+412
+413
+414
+415
+416
+417
+418
+419
+420
+421
+422
+423
+424
+425
+426
+427
+428
+429
+430
+431
+432
+433
+434
+435
+436
+437
+438
+439
+440
+441
+442
+443
+444
+445
+446
+447
+448
+449
+450
+451
+452
+453
+454
+455
+456
+457
+      font-size:clamp(2.5rem,6vw,5rem);
+      {"@type":"AdministrativeArea","name":"Sindh"},
+      {"@type":"Country","name":"Pakistan"}
+    ],
+    "contactPoint":{
+      "@type":"ContactPoint",
+      "telephone":"+923452355608",
+      "contactType":"customer service",
+      "availableLanguage":["English","Urdu"]
+    }
+  }
+  </script>
+</head>
+
+<body>
+
+  <div class="top">
+    <div class="wrap">
+      <span>Karachi, Sindh, Pakistan</span>
+      <span>Call / WhatsApp: +92 345 2355608</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home">
+        GEN Z
+        <span>Feroz Fisherman · Netting Solutions</span>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#cricket">Cricket Nets</a>
+        <a href="#bird">Anti-Bird Nets</a>
+        <a href="#safety">Safety Nets</a>
+        <a href="#fishing">Fishing Nets</a>
+        <a href="#gallery">Project Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="btn dark" href="https://wa.me/923452355608">Get a Quote</a>
+    </div>
+  </header>
+
+  <main id="home">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow">Feroz Fisherman · Karachi, Pakistan</div>
+
+        <h1>Cricket Netting, Sports Nets & Bird Protection Solutions</h1>
+
+        <p>
+          Practical netting solutions for indoor cricket practice,
+          sports grounds, balconies, rooftops, bird protection
+          and fishing requirements. Contact GEN Z for project details
+          and a quotation.
+        </p>
+
+        <div class="actions">
+          <a class="btn" href="#contact">Request a Quotation</a>
+          <a class="btn outline" href="https://wa.me/923452355608">WhatsApp Us</a>
+        </div>
+
+        <div class="hero-note">
+          GEN Z – Feroz Fisherman Netting Sale & Services
+        </div>
+      </div>
+    </section>
+
+    <!-- INDOOR CRICKET -->
+    <section id="cricket">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Sports netting</div>
+          <h2>Indoor Cricket Netting & Practice Nets</h2>
+Use Control + Shift + m to toggle the tab key moving focus. Alternatively, use esc then tab to move to the next interactive element on the page.
+No file chosen
+Attach files by dragging & dropping, selecting or pasting them.
+"
               alt="Sports ground ball stop protective netting"
               loading="lazy"
             >
