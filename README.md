@@ -161,7 +161,7 @@ footer a{color:var(--white)}
         <a class="btn btn-call" href="tel:+923452355608">Call +92 345 2355608</a>
       </div>
     </div>
-    <img src="src="https://github.com/ferozkhan1982/genz.com.pk/blob/f01ee286961e5a8a129b5ae63de44b4bba30282a/Indoor%20Cricket%20Nets%20Installation%20crew.png" alt="Indoor cricket netting installation and sports netting project by GEN Z Feroz Fisherman in Karachi" width="800" height="600" fetchpriority="high">
+    <img src="src="https://github.com/ferozkhan1982/genz.com.pk/blob/main/Indoor%20Cricket%20Nets%20Installation%20crew.png?raw=true" alt="Indoor cricket netting installation and sports netting project by GEN Z Feroz Fisherman in Karachi" width="800" height="600" fetchpriority="high">
   </div>
 </div>
 
