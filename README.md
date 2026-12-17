@@ -32,7 +32,7 @@
   "url": "https://genz.com.pk/",
   "telephone": "+923452355608",
   "description": "Supply, fabrication and installation of indoor cricket netting, anti-bird protection netting, sports safety nets and fishing nets in Karachi and across Pakistan.",
-  "image": "https://genz.com.pk/images/hero.jpg",
+  "image": "https://github.com/ferozkhan1982/genz.com.pk/blob/main/Cricket%20Net%20Installation%20in%20Progress.png?raw=true",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Khadda Market, Lyari",
