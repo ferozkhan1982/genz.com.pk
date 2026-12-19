@@ -1,5 +1,3 @@
-<!doctype html>
-<html lang="en">
 <head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#09271e"><meta name="description" content="Search Pakistan indoor cricket arenas by name, city and area. See listed hours, contact numbers and maps.">
